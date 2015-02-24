@@ -1,6 +1,11 @@
 ## Welcome to the GoulpLoader wiki!
 
-Wiki under construction...
+### Installation (No wiki page for the moment)
+
+* Add all these files to your webserver.
+* In your Garry's Mod server, go to your cfg folder, and edit "server.cfg"
+* Add this line sv_loadingurl "http://yourwebserver.something/folder_if_you_have_one"
+* Restart your GMod server and voila!
 
 ---
 
